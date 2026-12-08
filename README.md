@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, I'm Luis, and I am passionate about machine learning and software engineering. I want to provide value to real people.
+![GitHub Stats](https://vercel.app)
+![Top Langs](https://vercel.app)
+
 
 <!--
 **luisoleaa/luisoleaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
