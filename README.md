@@ -1,7 +1,8 @@
-## Hi, I'm Luis Olea
----
-I'm really passionate about machine learning and providing real value to real people through Software Engineering!
+## Hi, I'm Luis Olea!
 
+#### I'm really passionate about machine learning and providing real value to real people through Software Engineering
+#### I'm a 3rd-year Computer Science student at UC Davis and am open to work.
+---
 
 ### Languages and Frameworks
 <p align = "center">
