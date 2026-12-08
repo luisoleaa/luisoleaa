@@ -1,19 +1,31 @@
-## Hi, I'm Luis, and I am passionate about machine learning and software engineering. I want to provide value to real people.
-![GitHub Stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+## Hi, I'm Luis Olea
+---
+I'm really passionate about machine learning and providing real value to real people through Software Engineering!
 
 
-<!--
-**luisoleaa/luisoleaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Languages and Frameworks
+<p align = "center">
+  <a href = "https://www.python.org/">
+    <img src = "https://img.shields.io/badge/Python-purple" />
+  </a>
+  <a href = "https://www.typescriptlang.org/">
+    <img src = "https://img.shields.io/badge/TypeScript-blue"/>
+  </a>
+  <a href = "https://web.dev/javascript">
+    <img src = "https://img.shields.io/badge/JavaScript-yellow"/>
+  </a>
+  <a href = "https://cplusplus.com/">
+    <img src = "https://img.shields.io/badge/C++-red"/>
+  </a>
+  <a href = "https://react.dev/">
+    <img src = "https://img.shields.io/badge/React-green"/>
+  </a>
+  <a href = "https://pytorch.org/">
+    <img src = "https://img.shields.io/badge/PyTorch-orange"/>
+  </a>
+   <a href = "https://git-scm.com/">
+    <img src = "https://img.shields.io/badge/Git-pink"/>
+  </a>
+  
+  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
